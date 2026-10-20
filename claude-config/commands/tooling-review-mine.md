@@ -26,7 +26,7 @@ PHASE 0: SCOPE GATE
 
 **Out of scope, entirely:** anything under `/root/mark`, anything on the `mark`
 / `skybox7` box (2.25.76.180), the Duchamph GitHub org, Mark's Nextcloud
-(`files.skybox7.com`), Mark's Vaultwarden entries, and **https://status.skybox7.com**.
+(`cloud.skybox7.com`), Mark's Vaultwarden entries, and **https://status.skybox7.com**.
 Do not inventory it, do not touch it, do not report on it. If it surfaces, say
 one line that it surfaced and move on.
 

@@ -1,3 +1,6 @@
+---
+description: Share a visual explainer HTML file as a live Vercel URL, no authentication required
+---
 # Share Visual Explainer Page
 
 Share a visual explainer HTML file instantly via Vercel. Returns a live URL with no authentication required.

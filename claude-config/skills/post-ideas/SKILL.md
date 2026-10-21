@@ -11,7 +11,7 @@ End-to-end workflow for Justin's build-in-public content on LinkedIn, X, and Thr
 
 Before doing anything else, read these two files in full:
 
-1. `/root/wsg-voice/voice.md` — canonical voice spec. Anti-AI rules, banned vocabulary, length targets, hook patterns, output contract. Do not paraphrase or compress these rules at runtime.
+1. Voice spec: `/root/wsg-voice/voice.md` no longer exists anywhere on the devbox. Apply the anti-AI rules in `~/.claude/CLAUDE.md` (#7: no em dashes, en dashes or `…`) and the plain, specific style of recent posts, and tell Justin the canonical spec is missing.
 2. `/root/.claude/projects/-root/memory/feedback_no_twitch_retrospectives.md` — hard rule against Twitch-anchored posts.
 
 ## Step 1 — Research recent work
@@ -20,8 +20,8 @@ Pull the last 14 days of activity from these sources in parallel:
 
 ```bash
 # Infra audit (single best source — CHANGELOG-grade entries)
-cd /root/wsg-infra-audit && git log --since="14 days ago" --pretty=format:"%ad %s" --date=short
-head -150 /root/wsg-infra-audit/CHANGELOG.md
+cd /root/platform/wsg-infra-audit && git log --since="14 days ago" --pretty=format:"%ad %s" --date=short
+head -150 /root/platform/wsg-infra-audit/CHANGELOG.md
 
 # Per-project commits
 for repo in /root/dealophant /root/my-glp-shot /root/.openclaw/workspace/daily/wsg-cp; do
@@ -67,7 +67,7 @@ Recommend a strongest pick or full week/two-week lineup. Wait for Justin to pick
 
 ## Step 4 — Draft (when Justin confirms)
 
-Per voice.md output contract, generate three variants per topic:
+Per the output contract, generate three variants per topic:
 - **Variant A** — most direct telling, LinkedIn long-form (1,000-1,800 chars)
 - **Variant B** — different archetype angle on the same topic, LinkedIn long-form
 - **Variant C** — X-native, under 280 chars

@@ -1,0 +1,37 @@
+{
+ "jscpd": [
+  [
+   "claude-config/hooks/bash-guard-learn.py",
+   "claude-config/hooks/bash-guard.py",
+   1
+  ],
+  [
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/architecture.html",
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/data-table.html",
+   4
+  ],
+  [
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/architecture.html",
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/mermaid-flowchart.html",
+   4
+  ],
+  [
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/data-table.html",
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/data-table.html",
+   1
+  ],
+  [
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/data-table.html",
+   "claude-config/skills/visual-explainer/plugins/visual-explainer/templates/mermaid-flowchart.html",
+   3
+  ]
+ ],
+ "knip": [],
+ "lint": [
+  [
+   "tools/workspace_gen.py",
+   "F401",
+   1
+  ]
+ ]
+}

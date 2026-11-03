@@ -21,10 +21,6 @@
       "name": "meridian-mcp"
     },
     {
-      "path": "/root/platform/openpx",
-      "name": "openpx"
-    },
-    {
       "path": "/root/platform/Professor",
       "name": "Professor"
     },

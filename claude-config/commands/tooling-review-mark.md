@@ -22,7 +22,7 @@ This is client work. It stays fully isolated from Justin's own projects.
 | Code | `/root/mark` only — `skybox7`, `skybox7-platform`, `duchamp`, `dealer-sites`, `american-tank-company`, `foglamp`, `true-conviction` |
 | Docs | `/root/mark/skybox7-platform` (the estate map) and `/root/mark/skybox7/skybox7-infrastructure` (the box) |
 | Credentials | Mark's Vaultwarden entries only |
-| Tasks | the **Mark Projects** workspace on kaneo.willhitestrategy.org, one board per area (HOTEL, DASH, DESK, MARCEL, ATC, INFRA, VARB, FT, SUP, TURN, RTX) |
+| Tasks | GitHub issues on the right `Duchamph/<repo>` (which repo per area: `/root/mark/CLAUDE.md`). Kaneo is retired (2026-11-17). |
 
 **Hard boundaries for this session:**
 
@@ -195,9 +195,9 @@ systems** and **nothing was left on the devbox**.
 Then, short and plain: what is healthy · what you fixed · what is still broken and
 why · what monitors you added · what to build · what to retire.
 
-File anything outstanding as a card on the right Kaneo board in the **Mark
-Projects** workspace (`mcp__mcp-gateway__kaneo__*`, and never guess the board,
-ask). Say which board it landed on. Mark's own Nextcloud at `files.skybox7.com`
+File anything outstanding as a GitHub issue on the right `Duchamph/<repo>`
+(`gh issue create -R Duchamph/<repo>`; never guess the repo, ask). Say which
+repo it landed on. Kaneo is retired (2026-11-17): never file a Kaneo card. Mark's own Nextcloud at `files.skybox7.com`
 was retired on 2026-10-20; nothing goes there any more.
 
 Close every BrowserOS neo tab you opened.

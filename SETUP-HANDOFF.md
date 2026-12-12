@@ -153,8 +153,8 @@ Placed on the work PC: platform 27, ventures 11, personal 11, clients 1, unsorte
 | `spice-strategy` | ESTATE.md assigns it to `decommission`. |
 | `sam-sms`, `wsg-tiktok` | Exist only on VPS1 with no git remote. Cannot be cloned, only copied. |
 
-**Still in `unsorted/` (13),** with no assignment found in ESTATE.md or the VPS1 workspace
-files. Not guessed at, waiting to be sorted: `b-oss-partnership`, `cinder`,
+**Still in `unsorted/` (12),** with no assignment found in ESTATE.md or the VPS1 workspace
+files. Not guessed at, waiting to be sorted: `cinder`,
 `creator-discovery`, `dealophant-church-affiliate`, `event-roster`, `itsjustin-site`,
 `justin-tools`, `letta-tools`, `realm-of-the-arcs`, `tasks`, `thejdubb02`, `trackio`,
 `webdesign-inbox-agent`.

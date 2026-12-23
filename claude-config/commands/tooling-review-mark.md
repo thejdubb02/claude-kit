@@ -28,7 +28,8 @@ This is client work. It stays fully isolated from Justin's own projects.
 
 - Nothing built here deploys to Justin's VPSes (`vps1`–`vps4`). Ever.
 - Nothing here gets committed to `thejdubb02`.
-- Nothing here writes to **status.willhitestrategy.org**.
+- Nothing here writes to Justin's monitor (**Gatus** on **vps1**) or to
+  **status.willhitestrategy.org**.
 - Do not use Justin's Vaultwarden entries, even where they would work.
 - If anything of Justin's surfaces — WSG, Dealophant, my-glp-shot, Open Scoring,
   Swaypi, Sam, Sentinel, anything under `/root/platform` or `/root/ventures` — do
@@ -44,9 +45,11 @@ ssh mark "sqlite3 -readonly -cmd '.timeout 5000' \
 
 Mark's instance lives in the volume `uptime-kuma_uptime-kuma` on the `mark` box
 and its monitors include *Duchamp Hotel*, *Komodo (control)*, *Homepage (dashboard)*
-— roughly 18 in total. **Justin's** lives in `uptime-kuma-data` on **vps1** and is
-reached at `status.willhitestrategy.org`. If you land there, **stop**. If you
-cannot positively identify which instance you reached, **stop**. Never continue
+(roughly 18 in total). **Justin's** monitor is **Gatus** on **vps1** (container `gatus`,
+port 8011). It replaced his Uptime Kuma on 2026-09-21, but that volume
+(`uptime-kuma-data`) is still on vps1, and `status.willhitestrategy.org` is still his.
+If you land on any of these, **stop**. If you cannot positively identify which
+instance you reached, **stop**. Never continue
 against an unconfirmed target.
 
 **The devbox is a workbench only.** No client code, credentials, exports, database
@@ -116,7 +119,8 @@ PHASE 3: FIX
 
 Fix what is broken. **Stop and ask first** before anything that could affect a live
 client-facing service during business hours, anything destructive, and anything
-needing a credential rotation.
+needing a credential rotation. The shared policy's stop-and-ask list applies
+too: new spend, security-sensitive changes and destructive operations.
 
 ===========================================================
 PHASE 4: MONITORING COVERAGE
@@ -142,10 +146,12 @@ a page that returns 200 regardless is worse than none. Note that
 `bugs/open/BUG-0011-hub-login-not-monitored.md` already records one known gap —
 check whether it still stands.
 
-**Confirm Mark's Kuma itself is watched from outside**, so his instance going dark
-does not go unnoticed. Watching it from Justin's Kuma is the obvious way — that is
-a read-only external check and is permitted, but say explicitly that you did it and
-that it was the only cross-boundary action.
+**Check what watches Mark's Kuma from outside, and report any gap.** As of 2026-12-23
+nothing on Justin's side checks Kuma itself. The only check there is `outside-watch` on
+`watch1`, which tests port 443 on Mark's box every 5 minutes. That proves the box answers, not
+that Kuma works. Do not add a check on Justin's side in this session: it would mean
+changing his repo and **vps1**, which the boundaries above forbid. If Kuma still
+has no outside health check, tell Justin.
 
 ===========================================================
 PHASE 5: BUILD CANDIDATES
@@ -195,9 +201,11 @@ systems** and **nothing was left on the devbox**.
 Then, short and plain: what is healthy · what you fixed · what is still broken and
 why · what monitors you added · what to build · what to retire.
 
-File anything outstanding as a GitHub issue on the right `Duchamph/<repo>`
-(`gh issue create -R Duchamph/<repo>`; never guess the repo, ask). Say which
-repo it landed on. Kaneo is retired (2026-11-17): never file a Kaneo card. Mark's own Nextcloud at `files.skybox7.com`
+Fix small findings in the session instead of filing them. File a GitHub issue only when
+Justin must decide, the work is large or blocked, or it is a real bug you could not fix
+here. Optional build and retire ideas stay in the report. Issues go on the right
+`Duchamph/<repo>` (`gh issue create -R Duchamph/<repo>`; never guess the repo, ask). Say
+which repo it landed on. Kaneo is retired (2026-11-17): never file a Kaneo card. Mark's own Nextcloud at `files.skybox7.com`
 was retired on 2026-10-20; nothing goes there any more.
 
 Close every BrowserOS neo tab you opened.

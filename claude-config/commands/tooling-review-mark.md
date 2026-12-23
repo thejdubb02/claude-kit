@@ -119,7 +119,8 @@ PHASE 3: FIX
 
 Fix what is broken. **Stop and ask first** before anything that could affect a live
 client-facing service during business hours, anything destructive, and anything
-needing a credential rotation.
+needing a credential rotation. The shared policy's stop-and-ask list applies
+too: new spend, security-sensitive changes and destructive operations.
 
 ===========================================================
 PHASE 4: MONITORING COVERAGE
@@ -145,12 +146,12 @@ a page that returns 200 regardless is worse than none. Note that
 `bugs/open/BUG-0011-hub-login-not-monitored.md` already records one known gap —
 check whether it still stands.
 
-**Confirm Mark's Kuma itself is watched from outside**, so his instance going dark
-does not go unnoticed. The only outside check today is `outside-watch` on `watch1`,
-which tests port 443 on Mark's box every 5 minutes. That proves the box answers, not
+**Check what watches Mark's Kuma from outside, and report any gap.** As of 2026-12-23
+nothing on Justin's side checks Kuma itself. The only check there is `outside-watch` on
+`watch1`, which tests port 443 on Mark's box every 5 minutes. That proves the box answers, not
 that Kuma works. Do not add a check on Justin's side in this session: it would mean
-changing his repo and **vps1**, which the boundaries above forbid. Report the gap to
-Justin instead.
+changing his repo and **vps1**, which the boundaries above forbid. If Kuma still
+has no outside health check, tell Justin.
 
 ===========================================================
 PHASE 5: BUILD CANDIDATES

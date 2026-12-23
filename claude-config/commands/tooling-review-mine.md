@@ -120,7 +120,8 @@ PHASE 3: FIX
 
 Fix what is broken. **Stop and tell Justin instead of working around it** when a
 fix is destructive, needs a credential he has to rotate himself, or would change
-behaviour of anything client-facing.
+behaviour of anything client-facing. The shared policy's stop-and-ask list applies
+too: new spend, security-sensitive changes and destructive operations.
 
 Anything given an LLM gets all three, no exceptions: its own capped `orkeys` child
 key, an entry in `agent-infra/llm-registry.yaml` with a budget in
@@ -182,7 +183,8 @@ PHASE 6: DEPRECATION CANDIDATES
 
 Propose removal for anything unused 60+ days, superseded, or costing more upkeep
 than it returns. For each: what breaks if it goes, and what needs cleanup —
-monitors, cron/timer entries, credentials, DNS, docs.
+monitors, cron/timer entries, credentials, DNS, docs. Never propose Kaneo: Relay
+still uses it.
 
 For anything he approves: **disable the Gatus endpoint (generator `RETIRED`) rather than deleting it, and
 archive rather than delete.**

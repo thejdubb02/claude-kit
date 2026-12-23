@@ -28,7 +28,8 @@ This is client work. It stays fully isolated from Justin's own projects.
 
 - Nothing built here deploys to Justin's VPSes (`vps1`–`vps4`). Ever.
 - Nothing here gets committed to `thejdubb02`.
-- Nothing here writes to **status.willhitestrategy.org**.
+- Nothing here writes to Justin's monitor (**Gatus** on **vps1**) or to
+  **status.willhitestrategy.org**.
 - Do not use Justin's Vaultwarden entries, even where they would work.
 - If anything of Justin's surfaces — WSG, Dealophant, my-glp-shot, Open Scoring,
   Swaypi, Sam, Sentinel, anything under `/root/platform` or `/root/ventures` — do
@@ -44,9 +45,11 @@ ssh mark "sqlite3 -readonly -cmd '.timeout 5000' \
 
 Mark's instance lives in the volume `uptime-kuma_uptime-kuma` on the `mark` box
 and its monitors include *Duchamp Hotel*, *Komodo (control)*, *Homepage (dashboard)*
-— roughly 18 in total. **Justin's** lives in `uptime-kuma-data` on **vps1** and is
-reached at `status.willhitestrategy.org`. If you land there, **stop**. If you
-cannot positively identify which instance you reached, **stop**. Never continue
+(roughly 18 in total). **Justin's** monitor is **Gatus** on **vps1** (container `gatus`,
+port 8011). It replaced his Uptime Kuma on 2026-09-21, but that volume
+(`uptime-kuma-data`) is still on vps1, and `status.willhitestrategy.org` is still his.
+If you land on any of these, **stop**. If you cannot positively identify which
+instance you reached, **stop**. Never continue
 against an unconfirmed target.
 
 **The devbox is a workbench only.** No client code, credentials, exports, database
@@ -143,9 +146,11 @@ a page that returns 200 regardless is worse than none. Note that
 check whether it still stands.
 
 **Confirm Mark's Kuma itself is watched from outside**, so his instance going dark
-does not go unnoticed. Watching it from Justin's Kuma is the obvious way — that is
-a read-only external check and is permitted, but say explicitly that you did it and
-that it was the only cross-boundary action.
+does not go unnoticed. The only outside check today is `outside-watch` on `watch1`,
+which tests port 443 on Mark's box every 5 minutes. That proves the box answers, not
+that Kuma works. Do not add a check on Justin's side in this session: it would mean
+changing his repo and **vps1**, which the boundaries above forbid. Report the gap to
+Justin instead.
 
 ===========================================================
 PHASE 5: BUILD CANDIDATES

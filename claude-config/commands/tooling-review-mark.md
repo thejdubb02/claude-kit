@@ -201,9 +201,11 @@ systems** and **nothing was left on the devbox**.
 Then, short and plain: what is healthy · what you fixed · what is still broken and
 why · what monitors you added · what to build · what to retire.
 
-File anything outstanding as a GitHub issue on the right `Duchamph/<repo>`
-(`gh issue create -R Duchamph/<repo>`; never guess the repo, ask). Say which
-repo it landed on. Kaneo is retired (2026-11-17): never file a Kaneo card. Mark's own Nextcloud at `files.skybox7.com`
+Fix small findings in the session instead of filing them. File a GitHub issue only when
+someone must decide, the work is large or blocked, or it is a real bug you could not fix
+here. Optional build and retire ideas stay in the report. Issues go on the right
+`Duchamph/<repo>` (`gh issue create -R Duchamph/<repo>`; never guess the repo, ask). Say
+which repo it landed on. Kaneo is retired (2026-11-17): never file a Kaneo card. Mark's own Nextcloud at `files.skybox7.com`
 was retired on 2026-10-20; nothing goes there any more.
 
 Close every BrowserOS neo tab you opened.

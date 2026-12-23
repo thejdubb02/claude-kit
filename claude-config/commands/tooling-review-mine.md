@@ -199,9 +199,12 @@ instance you wrote to.
 Then, short and plain: what is healthy · what you fixed · what is still broken and
 why · what monitors you added · what to build · what to retire.
 
-File anything left outstanding as a GitHub issue on the `thejdubb02` repo it belongs to.
-Search for an existing issue first, group related findings, and label it `needs-justin`
-if he must decide. Only a personal reminder goes to Nextcloud Tasks (skill
-`personal-tasks`). Close any issue this session actually finished, with evidence.
+Fix small findings in the session instead of filing them. File a GitHub issue on the
+`thejdubb02` repo it belongs to only when Justin must decide (label `needs-justin`), the
+work is large or blocked, or it is a real bug you could not fix here. Search for an
+existing issue first and group related findings. Optional build and retire ideas stay in
+the report; if one is worth keeping, park it under the `later` label. Only a personal
+reminder goes to Nextcloud Tasks (skill `personal-tasks`). Close any issue this session
+actually finished, with evidence.
 
 Close every BrowserOS neo tab you opened.

@@ -1,5 +1,5 @@
 ---
-description: Full tooling review of CLIENT infrastructure (Mark / Skybox7 / Duchamp). Hard-isolated from Justin's own estate — separate box, separate Kuma, separate vault entries.
+description: Full tooling review of CLIENT infrastructure (Mark / Skybox7 / Duchamp). Hard-isolated from Justin's own estate — separate box, separate monitor, separate vault entries.
 ---
 
 Full tooling review for **client infrastructure — Mark Luzaich / Skybox7 / Duchamp

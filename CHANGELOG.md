@@ -2,4 +2,4 @@
 
 ## 2026-12-31
 
-- The tooling review command says "separate monitor", not "separate Kuma", because Uptime Kuma is no longer the monitor (thejdubb02/mcp-gateway#36).
+- The tooling review command says "separate monitor", not "separate Kuma", because Justin's monitor is Gatus now, not Uptime Kuma (thejdubb02/mcp-gateway#36).
